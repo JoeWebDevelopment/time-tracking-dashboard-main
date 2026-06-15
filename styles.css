@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+body{
+    background-color: #0E1323;
+    display: grid;
+    place-content: center;
+    font-family: "Rubik", sans-serif;
+    min-height: 100vh;
+}
+
+
+.dashboard{
+    width: 100%;
+    max-width: 1116px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-areas: 
+    
+    "profile box1 box2 box3"
+    "profile box4 box5 box6"
+    ;
+    gap: 2rem;
+
+}
+
+.profile{
+    grid-area: profile;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #1C204B;
+
+}
+
+.profile-info{
+background-color: #5747EA;
+padding: 2rem;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap:  40px;
+border-radius: 1rem;
+}
+
+
+.timeframe{
+    border-radius: 1rem;
+    padding: 2rem;
+    width: 100%;
+}
+
+.profile-image{
+    width: 75px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+
+.activity-card[data-attribute="work"]{
+    grid-area: box1;
+    background-color: #D96C47;
+    background-image: url("./images/icon-work.svg");
+}
+
+.activity-card[data-attribute="play"]{
+    grid-area: box2;
+    background-color: #3F9CBB;
+    background-image: url("./images/icon-play.svg");
+}
+
+.activity-card[data-attribute="study"]{
+    grid-area: box3;
+    background-color: #F04667;
+    background-image: url("images/icon-study.svg");
+}
+
+.activity-card[data-attribute="exercise"]{
+    grid-area: box4;
+    background-color: #29BA66;
+    background-image: url("images/icon-exercise.svg");
+}
+
+.activity-card[data-attribute="social"]{
+    grid-area: box5;
+    background-color: #5A1CBB;
+    background-image: url("images/icon-social.svg");
+}
+
+.activity-card[data-attribute="self-care"]{
+    grid-area: box6;
+    background-color: #E6A532;
+    background-image: url("images/icon-self-care.svg");
+}
+
+.profile-name{
+font-family: "Rubik";
+font-size: 40px;
+font-style: normal;
+font-weight: 300;
+line-height: 47px;
+color: #FFF;
+}
+
+.timeframe-options{
+    display: flex;
+padding-bottom: 1px;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+gap: 21px;
+list-style-type: none;
+}
+
+button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #7078C9;
+    font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 21px;
+}
+
+.activity-card--content{
+    background-color: #0E1323;
+    padding: 2rem;
+    border-radius: 1rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.activity-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background-repeat: no-repeat;
+    background-position: top right 16px;
+    background-size: 3rem;
+    border-radius: 1rem;
+    padding-top: 2.5rem;
+    
+    
+}
+
+.activity-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activity-type{
+    font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: 21px;
+}
+
+.activity-time{
+    font-size: 56px;
+font-style: normal;
+font-weight: 300;
+line-height: 66px; 
+}
+
+.prior-time{
+    font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 18px;
+color: #BBC0FF;
+}
+
+.activity-data-time{
+    flex-direction: column;
+align-items: flex-start;
+gap: .5rem;
+}
+
+.report{
+    font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 18px;
+color: #BBC0FF
+;
+}
